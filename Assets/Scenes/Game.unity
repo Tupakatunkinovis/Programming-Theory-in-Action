@@ -377,11 +377,6 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 1
---- !u!198 &603588207 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 8313113770538107797, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-  m_PrefabInstance: {fileID: 478211047024771287}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &757518055
 GameObject:
   m_ObjectHideFlags: 0
@@ -681,34 +676,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: PremiumToaster
       objectReference: {fileID: 0}
-    - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: repairTime
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: instantRepair
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: flameColorParticleSystem
-      value: 
-      objectReference: {fileID: 603588207}
-    - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: usesBeforeRepairIsNeeded
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 3068099591091757419, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: InitialModule.startColor.maxColor.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3068099591091757419, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: InitialModule.startColor.maxColor.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3068099591091757419, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
-      propertyPath: InitialModule.startColor.maxColor.r
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5024274114725588008, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -862,10 +829,6 @@ PrefabInstance:
     - target: {fileID: 6813947396364616869, guid: cd8fa36f900677a47b7b5e4c78ae9008, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7836413099059912213, guid: cd8fa36f900677a47b7b5e4c78ae9008, type: 3}
-      propertyPath: repairTime
-      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
