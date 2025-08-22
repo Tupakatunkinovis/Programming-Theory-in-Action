@@ -51,6 +51,7 @@ public class PremiumToaster : Toaster
             main.startColor = particleSystemColor;
 
             fireVFXGameObject.GetComponent<ParticleSystem>().Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            uses = 0;
         }
     }
 

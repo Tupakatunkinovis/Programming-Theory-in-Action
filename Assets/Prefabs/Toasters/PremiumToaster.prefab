@@ -128,9 +128,11 @@ MonoBehaviour:
   isRepairing: 0
   uses: 0
   usesBeforeRepairIsNeeded: 15
-  repairTime: 15
+  repairTime: 5
   fireClip: {fileID: 8300000, guid: 94bc8546fe222904c9fd6e0438c1b6fc, type: 3}
   dingClip: {fileID: 8300000, guid: b41b46a27194f384187b552d9ee04932, type: 3}
+  flameColorParticleSystem: {fileID: 8313113770538107797}
+  instantRepairAvailable: 0
 --- !u!1001 &4323117801822488878
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -248,5 +250,10 @@ Transform:
 --- !u!1 &3068099591091757421 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1255053967005034563, guid: 7e8d30e7be9957c43862563919b4cbcf, type: 3}
+  m_PrefabInstance: {fileID: 4323117801822488878}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &8313113770538107797 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 5233411815825279675, guid: 7e8d30e7be9957c43862563919b4cbcf, type: 3}
   m_PrefabInstance: {fileID: 4323117801822488878}
   m_PrefabAsset: {fileID: 0}

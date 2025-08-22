@@ -430,9 +430,9 @@ MonoBehaviour:
   - {fileID: 8481114627494038589, guid: ee9b258adb7a18b42b7e50364edf05d0, type: 3}
   - {fileID: 4307190455485740134, guid: cfe8af603a15cbf44b7097fc058d8dad, type: 3}
   - {fileID: 7667704690771985438, guid: dfb79905393042541b3074f21b82460a, type: 3}
-  timeBetweenSpawnsMin: 1
+  timeBetweenSpawnsMin: 0.5
   timeBetweenSpawnsMax: 3
-  numberOfSpawns: 5
+  numberOfSpawns: 9999999
   spawnPointMin: 0.44
   spawnPointMax: 5
 --- !u!4 &812516797 stripped
@@ -683,7 +683,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
       propertyPath: repairTime
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
       propertyPath: instantRepair
@@ -695,7 +695,7 @@ PrefabInstance:
       objectReference: {fileID: 603588207}
     - target: {fileID: 1731733317303212283, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
       propertyPath: usesBeforeRepairIsNeeded
-      value: 1
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 3068099591091757419, guid: d6cda3cb48624d84db98c3b17896590b, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
@@ -862,6 +862,10 @@ PrefabInstance:
     - target: {fileID: 6813947396364616869, guid: cd8fa36f900677a47b7b5e4c78ae9008, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7836413099059912213, guid: cd8fa36f900677a47b7b5e4c78ae9008, type: 3}
+      propertyPath: repairTime
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

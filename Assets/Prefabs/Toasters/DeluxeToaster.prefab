@@ -128,7 +128,7 @@ MonoBehaviour:
   isRepairing: 0
   uses: 0
   usesBeforeRepairIsNeeded: 10
-  repairTime: 10
+  repairTime: 5
   fireClip: {fileID: 8300000, guid: 94bc8546fe222904c9fd6e0438c1b6fc, type: 3}
   dingClip: {fileID: 8300000, guid: b41b46a27194f384187b552d9ee04932, type: 3}
 --- !u!1001 &4728021706151690447

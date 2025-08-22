@@ -6,7 +6,7 @@ public class SpawnManager : MonoBehaviour
     private GameManager gameManager;
 
     [SerializeField] private GameObject[] breadPrefabs;
-    [SerializeField] private float timeBetweenSpawnsMin = 1, timeBetweenSpawnsMax = 3;
+    [SerializeField] private float timeBetweenSpawnsMin = 0.5f, timeBetweenSpawnsMax = 3;
     [SerializeField] private int numberOfSpawns;
     [SerializeField] private float 
         spawnPointMin = .44f, 

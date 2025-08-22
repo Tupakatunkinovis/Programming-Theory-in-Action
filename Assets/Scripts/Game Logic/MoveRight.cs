@@ -10,6 +10,7 @@ public class MoveRight : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        speed = Random.Range(1f, 3f);
     }
 
     void Update()
