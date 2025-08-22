@@ -1,0 +1,36 @@
+Game name: Toaster Worker
+
+Game objective:
+You have 3 toasters, each one is focused to one type of bread and you have to use it for the correct bread type so you don't get the durability go down too fast and have to wait for the repair to be done. Toast all the bread before they reach the objective or you will lose!
+
+How to play:
+Breads will appear on game you click to select one and click to a toaster to use the toaster with the previously selected bread. It will start toasting it.
+
+There are 3 types of Breads:
+1. White Bread: 1 use.
+2. Wholemeal Bread: 2 uses.
+3. Rye Bread: 3 uses.
+
+There are 3 types of Toasters:
+1. Basic Toaster:
+	Durability: 5 uses.
+	Toast time: 10 sec.
+	Number of toasts at same time: 1
+	Target Bread: White bread.
+	Repair time: 5 seconds.
+	
+2. Deluxe Toaster:
+	Durability: 10 uses.
+	Toast time: 5 sec.
+	Number of toasts at same time: 1
+	Target Bread: Wholemeal bread.
+	Repair time: 10 seconds.
+
+3. Premium Toaster:
+	Durability: 25 uses.
+	Toast time: 2 sec.
+	Number of toasts at same time: 2
+	Target Bread: Rye bread.
+	Repair time: 20 seconds.
+	
+
